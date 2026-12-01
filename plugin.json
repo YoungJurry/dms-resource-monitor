@@ -3,6 +3,7 @@
   "name": "Resource Monitor",
   "description": "Real-time CPU, memory and swap usage with circular progress indicators",
   "version": "1.0.0",
+  "requires_dms": ">=2.0.0",
   "author": "youngshine",
   "icon": "memory",
   "type": "widget",

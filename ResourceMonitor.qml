@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -181,7 +182,7 @@ PluginComponent {
             }
         }
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: ringRoot.iconName
             size: 15
